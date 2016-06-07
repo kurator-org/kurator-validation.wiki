@@ -1,1 +1,8 @@
 This is the documentation for the Assess Geography workflow for Darwin Core Archives.
+
+This workflow:
+* downloads a Darwin Core Archive from a URL
+* extracts the core file of a Darwin Core Archive to a tab-separated text file
+* extracts distinct values of a set of fields from the text file
+* writes the distinct geography combinations to a report file
+* writes the recommended geography changes for input records to a report file
