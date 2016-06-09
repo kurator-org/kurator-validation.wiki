@@ -1,0 +1,1 @@
+This is a page to explain the content of report files for the Unique Term Value Count actor.
