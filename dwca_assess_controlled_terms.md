@@ -7,7 +7,12 @@ This workflow [1]:
 * finds the distinct values for each term that have vetted recommendations in a controlled vocabulary
 * writes a report file for each term for which recommendations were found
 
-Darwin Core terms [2] with recommended controlled vocabularies:
+The artifacts produced by this workflow are:
+* the Darwin Core archive file downloaded from the URL provided
+* the core file of the downloaded archive as a TSV file
+* a Term Recommendation Report [2] with file name of the form [term name]_standardization_report_[UUID].txt
+
+Darwin Core terms [3] with recommended controlled vocabularies:
 * basisOfRecord
 * day
 * disposition
@@ -35,4 +40,6 @@ Darwin Core terms [2] with recommended controlled vocabularies:
 ## References
 [1] https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_assess_controlled_terms.yaml
 
-[2] http://rs.tdwg.org/dwc/terms/index.htm
+[2] https://github.com/kurator-org/kurator-validation/wiki/Term-Recommendation-Report
+
+[3] http://rs.tdwg.org/dwc/terms/index.htm
