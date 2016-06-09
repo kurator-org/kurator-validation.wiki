@@ -7,3 +7,27 @@ This workflow:
 * finds the distinct values for each term that have vetted recommendations in a controlled vocabulary
 * writes a report file for each term for which recommendations were found
 
+Darwin Core terms with recommended controlled vocabularies (see http://rs.tdwg.org/dwc/terms/index.htm):
+* basisOfRecord
+* day
+* disposition
+* establishmentMeans
+* geodeticDatum
+* georeferenceVerificationStatus
+* identificationQualifier
+* identificationVerificationStatus
+* language
+* license
+* lifeStage
+* month
+* nomenclaturalCode
+* nomenclaturalStatus
+* occurrenceStatus
+* organismScope
+* preparations
+* reproductiveCondition
+* sex
+* typeStatus
+* taxonRank
+* taxonomicStatus
+* type
