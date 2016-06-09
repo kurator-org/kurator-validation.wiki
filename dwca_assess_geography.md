@@ -1,4 +1,4 @@
-This is the documentation for the Assess Geography workflow for Darwin Core Archives.
+This is the documentation for the Assess Geography workflow (https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_assess_geography.yaml) for Darwin Core Archives.
 
 This workflow:
 * downloads a Darwin Core Archive from a URL
