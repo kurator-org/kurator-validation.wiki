@@ -33,6 +33,6 @@ Darwin Core terms [2] with recommended controlled vocabularies:
 * type
 
 ## References
-References
 [1] https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_assess_controlled_terms.yaml
+
 [2] http://rs.tdwg.org/dwc/terms/index.htm
