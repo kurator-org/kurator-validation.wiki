@@ -1,4 +1,4 @@
-## Assess Controlled Vocabularies workflow
+## Assess Controlled Vocabularies Workflow
 
 This workflow [1]:
 * downloads a Darwin Core Archive from a URL
