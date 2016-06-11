@@ -10,8 +10,8 @@ This workflow [1]:
 The artifacts produced by this workflow are:
 * the Darwin Core archive file downloaded from the URL provided
 * the core file of the downloaded archive as a TSV file
-* a Geography Recommendation Report [2] with file name of the form geog_recommendation_report_[UUID].txt
-* a Geography Row Recommendation Report [3] with file name of the form geog_row_recommendation_report_[UUID].txt
+* a Geography Recommendation Report [2] with file name of the form geog_recommendation_report_[UUID].csv
+* a Geography Row Recommendation Report [3] with file name of the form geog_row_recommendation_report_[UUID].csv
 
 ## References
 [1] https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_assess_geography.yaml
