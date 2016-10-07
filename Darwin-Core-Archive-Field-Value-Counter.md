@@ -1,4 +1,4 @@
-This workflow [1]:
+This workflow:
 * creates a given directory as a workspace
 * downloads a Darwin Core Archive from a given URL
 * extracts the core file of a Darwin Core Archive to a tab-separated text file
