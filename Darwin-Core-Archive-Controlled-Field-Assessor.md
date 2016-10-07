@@ -17,7 +17,7 @@ Workflow configuration file: https://github.com/kurator-org/kurator-validation/b
 
 Field Value Count Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 
-Field Value Recommendation Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Term-Recommendation-Report
+Field Value Recommendation Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Recommendation-Report
 
 Darwin Core Controlled Value lookup files: https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
 
