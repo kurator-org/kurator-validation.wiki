@@ -6,7 +6,7 @@ This workflow:
 
 The files produced by this workflow are:
 * **dwca.zip** - the Darwin Core archive file downloaded from the given URL
-* **dwca_extractedoccurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
+* **dwca_extracted_occurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
 * **count_[field].csv** - for each field in the given list of fields, a file containing the distinct values and the number of times they appeared in the extracted core file. Files are named 'count_[field].csv', where [field] is the name of the field for which the report is being made.
 
 ## References
