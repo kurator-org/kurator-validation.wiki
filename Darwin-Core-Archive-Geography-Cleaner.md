@@ -24,7 +24,7 @@ The files produced by this workflow are:
 * **recommended_geography.csv** - file containing the recommendations to standardize distinct combinations of higher geography.
 
 ## References
-Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_geography_assessor.yaml
+Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_geography_cleaner.yaml
 
 Field Value Count Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 
