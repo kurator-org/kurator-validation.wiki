@@ -3,7 +3,6 @@ This workflow:
 * downloads a Darwin Core Archive from a given URL
 * downloads a geography lookup file from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
 * downloads a country lookup file from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
-for each field in a given list of fields, creates a report of counts of distinct values
 * extracts the core file of the Darwin Core Archive to a tab-separated text file
 * creates a report of counts of distinct values of the combination of higher geography fields
 * creates a report of counts of distinct values of the country field
