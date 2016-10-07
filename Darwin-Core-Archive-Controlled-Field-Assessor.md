@@ -10,7 +10,7 @@ The files produced by this workflow are:
 * **dwca.zip** - the Darwin Core archive file downloaded from the given URL
 * **dwca_extractedoccurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
 * **recommended_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file for which recommendations could be found, a file containing the recommendations to standardize values in that field.
-* **vocab_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field.
+* **vocab_[field].txt** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field.
 
 ## References
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_controlled_term_assessor.yaml
