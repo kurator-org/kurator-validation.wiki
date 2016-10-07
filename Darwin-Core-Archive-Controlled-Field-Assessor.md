@@ -19,7 +19,7 @@ Field Value Count Report explanation: https://github.com/kurator-org/kurator-val
 
 Field Value Recommendation Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Term-Recommendation-Report
 
-Darwin Core Controlled Value lookup files: https://raw.githubusercontent.com/kurator-org/kurator-validation/master/packages/kurator_dwca/data/vocabularies/
+Darwin Core Controlled Value lookup files: https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
 
 Darwin Core Controlled Value fields (from http://rs.tdwg.org/dwc/terms/index.htm):
 * basisOfRecord
