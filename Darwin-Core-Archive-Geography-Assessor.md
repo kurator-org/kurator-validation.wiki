@@ -14,7 +14,6 @@ The files produced by this workflow are:
 * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file.
 * **dwca_extractedoccurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
-* **dwca_extractedoccurrences_with_new_geography.txt** - a copy of the file dwca_extractedoccurrences.txt with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with field names having '_orig' appended to them.
 * **dwca.zip** - the Darwin Core archive file downloaded from the given URL
 * **lookup_country.txt** - downloaded copy of the country lookup file
 * **lookup_geography.txt** - downloaded copy of the geography lookup file
