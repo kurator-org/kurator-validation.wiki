@@ -12,4 +12,4 @@ The files produced by this workflow are:
 ## References
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_term_values.yaml 
 
-Field Value Count Report file explanation: https://github.com/kurator-org/kurator-validation/wiki/Unique-Term-Value-Count-Report
+Field Value Count Report file explanation: https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
