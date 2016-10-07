@@ -8,6 +8,7 @@ This workflow:
 * creates a report of counts of distinct values of the country field
 * creates a report of recommended values for geography
 * creates a report of geography combinations not found in the geography lookup file
+* creates a report of country values not found in the country lookup file
 
 The files produced by this workflow are:
 * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
@@ -17,6 +18,7 @@ The files produced by this workflow are:
 * **dwca.zip** - the Darwin Core archive file downloaded from the given URL
 * **lookup_country.txt** - downloaded copy of the country lookup file
 * **lookup_geography.txt** - downloaded copy of the geography lookup file
+* **new_country.csv** - file containing the country values not found in the country lookup file.
 * **new_geography.csv** - file containing the distinct combinations of higher geography not found in the geography lookup file.
 * **recommended_geography.csv** - file containing the recommendations to standardize distinct combinations of higher geography.
 
