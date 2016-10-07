@@ -1,8 +1,7 @@
 This workflow:
 * takes a Darwin Core CSV file as input
 * runs a scientific name validation against a chosen taxonomic authority
-* runs an event outlier detection
-* runs an eventDate validation
+* runs an eventDate validation (including checking the event date against birth/death dates for the collector, if known).
 * runs a georeference validation
 * runs an basisOfRecord validation
 * creates an Excel spreadsheet containing the original data with highlights on fields with validation issues, and extra worksheets with annotations about the validation processes for each record.
