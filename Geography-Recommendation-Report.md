@@ -10,6 +10,7 @@ North America|Mexico||Tamaulipas|||||,North America|Mexico|MX|Tamaulipas|||||,1
 ```
 
 Thus, for the combination 'Asia|Indonesia||West Java|||||', the geography lookup file recommends:
+
 Asia|Indonesia|ID|Jawa Barat||||Greater Sunda Islands|Java
 
 or
