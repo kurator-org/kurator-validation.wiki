@@ -13,7 +13,7 @@ The files produced by this workflow are:
 * **vocab_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field.
 
 ## References
-Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_assess_controlled_terms.yaml 
+Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_controlled_term_assessor.yaml
 
 Field Value Count Report explanation: https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 
