@@ -1,19 +1,22 @@
-Geography Recommendation reports contain one row for every distinct combination of geography fields in the source file for which at least one change to a geography field is recommended. The report consists of the following fields:
-* geogkey - a distinct value of the 'key' created from the verbatim values of the Darwin Core geography terms (see below and [1]) in the source file and in the geography vocabulary
-* checked - 1 if the verbatim value has been vetted in the vocabulary. Note: standard values are not recommended as substitutions for the verbatim value if checked is 0.
-* incorrectable - 1 if the value in the verbatim field can not be unambiguously completed
-* continent
-* country
-* countryCode
-* stateProvince
-* county
-* municipality
-* waterBody
-* islandGroup
-* island
-* error - an optional textual explanation of what is wrong with the verbatim value
-* comment - further information about the recommendation
-* higherGeographyID - an identifier for the geography key in the vocabulary file
+Geography Recommendation Reports contain three columns and one row for every distinct value of the field in the source file that can be found in a vocabulary lookup file for that field, and is not already a standard value. The first column is the set of names of the geography fields (separated by '|', see below) in which the combination was found. The second column is the combination of the recommended standard values to use in place of the combination given. The third column signifies whether the recommended standard value has been vetted (1) or not (0).
 
-## References
-[1] http://rs.tdwg.org/dwc/terms/index.htm#locationindex
+Following is an example of a Field Value Recommendation Report:
+```
+continent|country|countryCode|stateProvince|county|municipality|waterBody|islandGroup|island,standard,vetted
+Asia|Indonesia||West Java|||||,Asia|Indonesia|ID|Jawa Barat||||Greater Sunda Islands|Java,1
+North America|United States||Wyoming|Converse County||||,North America|United States|US|Wyoming|Converse||||,1
+North America|United States||Arizona|Coconino County||||,North America|United States|US|Arizona|Coconino||||,1
+North America|Mexico||Tamaulipas|||||,North America|Mexico|MX|Tamaulipas|||||,1
+```
+
+Thus, for the combination 'Asia|Indonesia||West Java|||||', the geography lookup file recomends:
+Asia|Indonesia|ID|Jawa Barat||||Greater Sunda Islands|Java
+
+or
+
+continent = Asia
+country = Indonesia
+countryCode = ID
+stateProvince = Jawa Barat
+islandGroup = Greater Sunda Islands
+island = Java
