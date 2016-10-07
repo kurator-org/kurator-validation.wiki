@@ -4,6 +4,7 @@ This workflow:
 * downloads vocabulary lookup files from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies.
 * extracts the core file of a Darwin Core Archive to a tab-separated text file
 * for each field in a the list of Darwin Core Controlled Value fields (see below), creates a report of counts of distinct values 
+* for each field in a the list of Darwin Core Controlled Value fields (see below), creates a report of recommended values for values that are not standard.
 
 The files produced by this workflow are:
 * **count_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the distinct values and the number of times they appeared in the extracted core file.
