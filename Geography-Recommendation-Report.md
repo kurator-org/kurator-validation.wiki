@@ -9,14 +9,14 @@ North America|United States||Arizona|Coconino County||||,North America|United St
 North America|Mexico||Tamaulipas|||||,North America|Mexico|MX|Tamaulipas|||||,1
 ```
 
-Thus, for the combination 'Asia|Indonesia||West Java|||||', the geography lookup file recomends:
+Thus, for the combination 'Asia|Indonesia||West Java|||||', the geography lookup file recommends:
 Asia|Indonesia|ID|Jawa Barat||||Greater Sunda Islands|Java
 
 or
 
-continent = Asia
-country = Indonesia
-countryCode = ID
-stateProvince = Jawa Barat
-islandGroup = Greater Sunda Islands
-island = Java
+* continent = Asia
+* country = Indonesia
+* countryCode = ID
+* stateProvince = Jawa Barat
+* islandGroup = Greater Sunda Islands
+* island = Java
