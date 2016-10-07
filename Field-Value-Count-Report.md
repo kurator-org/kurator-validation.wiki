@@ -1,4 +1,4 @@
-Unique Term Value Count reports contain two columns and one row for every distinct value of the field in the source file. The first column is the name of the field on which the counts where made. The second column is the number of records in the source file where the field had a given value. Following is an example of a Field Value Count Report:
+Field Value Count reports contain two columns and one row for every distinct value of the field in the source file. The first column is the name of the field on which the counts where made. The second column is the number of records in the source file where the field had a given value. Following is an example of a Field Value Count Report:
 
 ```
 family,count
