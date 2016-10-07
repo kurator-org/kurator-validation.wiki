@@ -9,7 +9,7 @@ This workflow:
 The files produced by this workflow are:
 * **count_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the distinct values and the number of times they appeared in the extracted core file.
 * **dwca.zip** - the Darwin Core archive file downloaded from the given URL
-* **dwca_extractedoccurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
+* **dwca_extracted_occurrences.txt** - the core file of the downloaded Darwin Core Archive as a TXT file
 * **recommended_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file for which recommendations could be found, a file containing the recommendations to standardize values in that field.
 * **vocab_[field].txt** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field.
 
