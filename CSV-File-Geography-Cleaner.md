@@ -14,7 +14,8 @@ This workflow:
 
 The files produced by this workflow are:
 * **[input file name]** - the chosen input file
-* **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
+* **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with '_orig' appended to the field names.
+* **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file.
 field names having '_orig' appended to them.
 * **lookup_country.txt** - downloaded copy of the country lookup file
