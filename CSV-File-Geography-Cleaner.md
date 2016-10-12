@@ -13,8 +13,8 @@ This workflow:
 * creates a new occurrences file with the standardized geography incorporated and the original geography save in new fields
 
 The files produced by this workflow are:
-* **[input file name]** - the core file of the downloaded Darwin Core Archive as a TXT file
-* **[output file name]** - a copy of the file dwca_extractedoccurrences.txt with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
+* **[input file name]** - the chosen input file
+* **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file.
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file.
 field names having '_orig' appended to them.
 * **lookup_country.txt** - downloaded copy of the country lookup file
