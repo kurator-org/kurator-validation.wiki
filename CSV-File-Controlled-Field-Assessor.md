@@ -12,7 +12,7 @@ The files produced by this workflow are:
 * **[input file name]** - the chosen input file
 * **count_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the distinct values and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 * **recommended_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file for which recommendations could be found, a file containing the recommendations to standardize values in that field. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Recommendation-Report
-* **vocab_[field].txt** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field. See XXX (ref to vocab structure)
+* **vocab_[field].txt** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the lookup file to use for standardizing that field. See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
 
 ## References
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/dwca_controlled_term_assessor.yaml
