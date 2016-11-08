@@ -26,24 +26,24 @@ Darwin Core Controlled Value lookup files: https://github.com/kurator-org/kurato
 Darwin Core Controlled Value fields (from http://rs.tdwg.org/dwc/terms/index.htm):
 * basisOfRecord (http://rs.tdwg.org/dwc/terms/index.htm#basisOfRecord)
 * day (http://rs.tdwg.org/dwc/terms/index.htm#day)
-* disposition
-* establishmentMeans
-* geodeticDatum
-* georeferenceVerificationStatus
-* identificationQualifier
-* identificationVerificationStatus
-* language
-* license
-* lifeStage
-* month
-* nomenclaturalCode
-* nomenclaturalStatus
-* occurrenceStatus
-* organismScope
-* preparations
-* reproductiveCondition
-* sex
-* typeStatus
-* taxonRank
-* taxonomicStatus
-* type
+* disposition (http://rs.tdwg.org/dwc/terms/index.htm#disposition)
+* establishmentMeans (http://rs.tdwg.org/dwc/terms/index.htm#establishmentMeans)
+* geodeticDatum (http://rs.tdwg.org/dwc/terms/index.htm#geodeticDatum)
+* georeferenceVerificationStatus (http://rs.tdwg.org/dwc/terms/index.htm#georeferenceVerificationStatus)
+* identificationQualifier (http://rs.tdwg.org/dwc/terms/index.htm#identificationQualifier)
+* identificationVerificationStatus (http://rs.tdwg.org/dwc/terms/index.htm#identificationVerificationStatus)
+* language (http://rs.tdwg.org/dwc/terms/index.htm#language)
+* license (http://rs.tdwg.org/dwc/terms/index.htm#license)
+* lifeStage (http://rs.tdwg.org/dwc/terms/index.htm#lifeStage)
+* month (http://rs.tdwg.org/dwc/terms/index.htm#month)
+* nomenclaturalCode (http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalCode)
+* nomenclaturalStatus (http://rs.tdwg.org/dwc/terms/index.htm#nomenclaturalStatus)
+* occurrenceStatus (http://rs.tdwg.org/dwc/terms/index.htm#occurrenceStatus)
+* organismScope (http://rs.tdwg.org/dwc/terms/index.htm#organismScope)
+* preparations (http://rs.tdwg.org/dwc/terms/index.htm#preparations)
+* reproductiveCondition (http://rs.tdwg.org/dwc/terms/index.htm#reproductiveCondition)
+* sex (http://rs.tdwg.org/dwc/terms/index.htm#sex)
+* typeStatus (http://rs.tdwg.org/dwc/terms/index.htm#typeStatus)
+* taxonRank (http://rs.tdwg.org/dwc/terms/index.htm#taxonRank)
+* taxonomicStatus (http://rs.tdwg.org/dwc/terms/index.htm#taxonomicStatus)
+* type (http://rs.tdwg.org/dwc/terms/index.htm#type)
