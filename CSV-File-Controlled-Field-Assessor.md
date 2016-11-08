@@ -24,8 +24,8 @@ Field Value Recommendation Report explanation: https://github.com/kurator-org/ku
 Darwin Core Controlled Value lookup files: https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
 
 Darwin Core Controlled Value fields (from http://rs.tdwg.org/dwc/terms/index.htm):
-* basisOfRecord
-* day
+* basisOfRecord (http://rs.tdwg.org/dwc/terms/index.htm#basisOfRecord)
+* day (http://rs.tdwg.org/dwc/terms/index.htm#day)
 * disposition
 * establishmentMeans
 * geodeticDatum
