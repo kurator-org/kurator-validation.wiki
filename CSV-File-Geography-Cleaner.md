@@ -17,7 +17,7 @@ The files produced by this workflow are:
 * **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with '_orig' appended to the field names.
 * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
-* **lookup_country.txt** - downloaded copy of the country lookup file. See See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
+* **lookup_country.txt** - downloaded copy of the country lookup file. See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
 * **lookup_geography.txt** - downloaded copy of the geography lookup file
 * **new_country.csv** - file containing the country values not found in the country lookup file.
 * **new_geography.csv** - file containing the distinct combinations of higher geography not found in the geography lookup file.
