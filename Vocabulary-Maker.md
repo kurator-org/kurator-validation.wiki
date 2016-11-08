@@ -8,7 +8,7 @@ This workflow:
 
 The files produced by this workflow are:
 * **[input file name]** - the chosen input file
-* **[vocabulary file name]** - the name of the vocabulary file to be created
+* **[vocabulary file name]** - the name of the vocabulary file to be created. See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
 
 ## References
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/vocabulary_maker.yaml
