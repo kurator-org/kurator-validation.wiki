@@ -5,6 +5,9 @@ This workflow:
 * takes an output file format ('csv' or 'txt') as input
 * downloads a geography lookup file from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
 * downloads a country lookup file from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
+* downloads a Darwin Cloud lookup file from https://github.com/kurator-org/kurator-validation/tree/master/packages/kurator_dwca/data/vocabularies
+* creates a new file with as many field names standardized to Darwin Core as possible
+
 * creates a report of counts of distinct values of the combination of higher geography fields
 * creates a report of counts of distinct values of the country field
 * creates a report of recommended values for geography
@@ -16,7 +19,9 @@ The files produced by this workflow are:
 * **[input file name]** - the chosen input file
 * **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with '_orig' appended to the field names.
 * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
+* **lookup_darwin_cloud.txt** - downloaded copy of the Darwin Core field name lookup file
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
+* **darwinized_file.csv or darwinized_file.txt** - a copy of the input file with field names replaced by standard Darwin Core field names from lookup_darwin_cloud.txt. 
 * **lookup_country.txt** - downloaded copy of the country lookup file. See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
 * **lookup_geography.txt** - downloaded copy of the geography lookup file
 * **new_country.csv** - file containing the country values not found in the country lookup file.
