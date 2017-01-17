@@ -19,10 +19,10 @@ The files produced by this workflow are:
 * **[input file name]** - the chosen input file
 * **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with '_orig' appended to the field names.
 * **count_country.csv** - the distinct values of the country field and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
-* **lookup_darwin_cloud.txt** - downloaded copy of the Darwin Core field name lookup file
 * **count_geography.csv** - the distinct combination of values of the higher geography fields and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
 * **darwinized_file.csv or darwinized_file.txt** - a copy of the input file with field names replaced by standard Darwin Core field names from lookup_darwin_cloud.txt. 
 * **lookup_country.txt** - downloaded copy of the country lookup file. See https://github.com/kurator-org/kurator-validation/wiki/Vocabulary-File-Structure
+* **lookup_darwin_cloud.txt** - downloaded copy of the Darwin Core field name lookup file
 * **lookup_geography.txt** - downloaded copy of the geography lookup file
 * **new_country.csv** - file containing the country values not found in the country lookup file.
 * **new_geography.csv** - file containing the distinct combinations of higher geography not found in the geography lookup file.
