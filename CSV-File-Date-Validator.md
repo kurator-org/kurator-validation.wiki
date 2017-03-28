@@ -12,6 +12,7 @@ The files produced by this workflow are:
 * **lookup_darwin_cloud.txt** - downloaded copy of the Darwin Core field name lookup file
 * **event_dates.csv** - a file containing the distinct combination of values of the event date fields in the darwinized version of the input file an the corresponding interpretations of the eventDate
 * **dq_report.json** - a comprehensive validation report on the event date fields in the darwinized version of the input file
+* **dq_report.xlsx** - a comprehensive xlsx validation report on the event date fields in the darwinized version of the input file
 
 ## References
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_dwca/workflows/file_date_validator.yaml
