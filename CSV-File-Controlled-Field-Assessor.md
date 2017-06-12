@@ -8,6 +8,17 @@ This workflow:
 * for each field in a the list of Darwin Core Controlled Value fields (see below), creates a report of counts of distinct values 
 * for each field in a the list of Darwin Core Controlled Value fields (see below), creates a report of recommended values for values that are not standard.
 
+The Darwin Core fields required in the input to this workflow (or equivalent fields when the dataset is run through the darwinizer):
+* continent
+* country
+* countryCode
+* stateProvince
+* county
+* municipality
+* waterBody
+* islandGroup
+* island
+
 The files produced by this workflow are:
 * **[input file name]** - the chosen input file
 * **count_[field].csv** - for each Darwin Core Controlled Value field found in the extracted file, a file containing the distinct values and the number of times they appeared in the extracted core file. See https://github.com/kurator-org/kurator-validation/wiki/Field-Value-Count-Report
