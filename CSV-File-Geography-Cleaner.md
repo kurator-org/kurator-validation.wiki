@@ -15,6 +15,17 @@ This workflow:
 * creates a report of country values not found in the country lookup file
 * creates a new occurrences file with the standardized geography incorporated and the original geography save in new fields
 
+The Darwin Core fields required in the input to this workflow (or equivalent fields when the dataset is run through the darwinizer):
+* continent
+* country
+* countryCode
+* stateProvince
+* county
+* municipality
+* waterBody
+* islandGroup
+* island
+
 The files produced by this workflow are:
 * **[input file name]** - the chosen input file
 * **[output file name]** - a copy of the input file with higher geography fields replaced by standard values from lookup_geography and with original higher geography values copied to new fields with '_orig' appended to the field names.
