@@ -7,6 +7,13 @@ This workflow:
 * creates a new file with as many field names standardized to Darwin Core as possible
 * validates event date fields and fills in missing dates from atomic event date fields
 
+The Darwin Core fields required in the input to this workflow (or equivalent fields when the dataset is run through the darwinizer):
+* eventDate
+* day
+* month
+* year
+* verbatimEventDate
+
 The files produced by this workflow are:
 * **darwinized_file.csv or darwinized_file.txt** - a copy of the input file with field names replaced by standard Darwin Core field names from lookup_darwin_cloud.txt. 
 * **lookup_darwin_cloud.txt** - downloaded copy of the Darwin Core field name lookup file
