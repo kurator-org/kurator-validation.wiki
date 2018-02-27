@@ -14,6 +14,6 @@ The files produced by this workflow are:
 
 * parsed_file.csv - a copy of the input file with new columns for each of the properties in dwc:dynamicProperties and their values
 
-##References
+## References
 
 Workflow configuration file: https://github.com/kurator-org/kurator-validation/blob/master/packages/kurator_validation/workflows/parse_dynamic_properties.yaml
